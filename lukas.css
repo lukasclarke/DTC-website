@@ -1,0 +1,60 @@
+body {
+   
+  background-image: url("OIP.jpg");
+  background-repeat: no-repeat;
+  background-size:cover;
+}
+
+h1 {
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+p {
+  color: rgb(0, 0, 0);
+  font-family: verdana;
+  font-size: 30px;
+}
+/* This is a single-line comment */
+h2, p {
+    margin: 10px;
+  }
+ 
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+  }
+ 
+  ul li {
+    float: left;
+  }
+ 
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+ 
+  ul li a:hover {
+    background-color: #111111;
+  } 
+  ul li a:active {
+    background-color: #c51515;
+  } 
+body.home {
+background: url('23448.jpg') no-repeat center center fixed;
+background-size: cover;
+}
+.trophies {
+background: url(OIP.jpg);
+background-repeat: no-repeat;
+}
+.players {
+  background: url(hello.jpg);
+  background-repeat:no-repeat;
+  }
